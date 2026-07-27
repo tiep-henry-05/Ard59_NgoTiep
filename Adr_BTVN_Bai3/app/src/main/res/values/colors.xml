@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Recipe detail screen -->
+    <color name="photo_bg_start">#B8AA8C</color>
+    <color name="photo_bg_end">#8B7A5E</color>
+    <color name="text_title">#1C1C1C</color>
+    <color name="text_body">#9B9B9B</color>
+    <color name="stat_border">#ECECEC</color>
+    <color name="stat_value">#1C1C1C</color>
+    <color name="salmon_bg_start">#F7C9A6</color>
+    <color name="salmon_bg_end">#E38B5C</color>
+    <color name="tag_protein_bg">#DCF0C4</color>
+    <color name="tag_protein_text">#5C8A2E</color>
+    <color name="tag_fat_orange_bg">#FBE0B0</color>
+    <color name="tag_fat_orange_text">#B4791E</color>
+    <color name="tag_fat_blue_bg">#CDEEF0</color>
+    <color name="tag_fat_blue_text">#2E8A93</color>
+    <color name="button_dark">#1C1C1C</color>
+    <color name="star_yellow">#F5C518</color>
+    <color name="heart_red">#E53935</color>
+    <color name="ingredient_card_border">#F0F0F0</color>
+
+    <!-- Profile screen -->
+    <color name="profile_blue">#4C7FE0</color>
+    <color name="profile_blue_dark">#3A63C4</color>
+    <color name="profile_avatar_bg">#3E68B8</color>
+    <color name="profile_row_bg">#F3F6FB</color>
+    <color name="badge_green">#3FC873</color>
+
+    <!-- Login green (nature) screen -->
+    <color name="glass_white_20">#33FFFFFF</color>
+    <color name="glass_white_15">#26FFFFFF</color>
+    <color name="glass_border">#66FFFFFF</color>
+    <color name="field_border_light">#80FFFFFF</color>
+    <color name="olive_button_start">#C8D98B</color>
+    <color name="olive_button_end">#8FA84C</color>
+    <color name="sky_top">#4B5B63</color>
+    <color name="sky_bottom">#8FA05A</color>
+
+    <!-- Login pink (Karya Typography) screen -->
+    <color name="peach_top">#F6C9B8</color>
+    <color name="peach_bottom">#EDA98C</color>
+    <color name="peach_card">#40FFFFFF</color>
+    <color name="peach_text">#8A4A2E</color>
+    <color name="peach_field_bg">#33FFFFFF</color>
+    <color name="peach_button">#C9754A</color>
+    <color name="peach_circle">#30FFFFFF</color>
+</resources>

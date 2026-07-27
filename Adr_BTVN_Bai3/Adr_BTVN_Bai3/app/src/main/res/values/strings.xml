@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">bai3_layout</string>
+
+    <string name="back">Back</string>
+    <string name="favorite">Favorite</string>
+
+    <!-- Menu -->
+    <string name="menu_title">Chọn UI để xem</string>
+    <string name="menu_subtitle">Bài tập buổi 3 — 4 giao diện thực hành</string>
+    <string name="menu_item_recipe_title">Gourmet dessert</string>
+    <string name="menu_item_recipe_subtitle">Recipe detail screen</string>
+    <string name="menu_item_profile_title">Profile — Abimbola</string>
+    <string name="menu_item_profile_subtitle">Account / settings menu</string>
+    <string name="menu_item_login_green_title">Login — Nature</string>
+    <string name="menu_item_login_green_subtitle">Glass login card on green field</string>
+    <string name="menu_item_login_pink_title">Login — Karya Typography</string>
+    <string name="menu_item_login_pink_subtitle">Peach gradient glass login</string>
+
+    <!-- Recipe screen -->
+    <string name="recipe_title">Gourmet dessert</string>
+    <string name="recipe_description">Elegant layered mousse cake with fresh fruit toppings, including blueberries, kiwi.</string>
+
+    <string name="label_cooking_time">Cooking time</string>
+    <string name="value_cooking_time">30 mins</string>
+    <string name="label_difficulty">Difficulty</string>
+    <string name="value_difficulty">Medium</string>
+    <string name="label_servings">Servings</string>
+    <string name="value_servings">4 people</string>
+
+    <string name="ingredients_header">Ingredients (5)</string>
+    <string name="ingredient_name">Salmon</string>
+    <string name="ingredient_amount">300 gr</string>
+    <string name="tag_protein">Protein</string>
+    <string name="tag_fat">Fat</string>
+
+    <string name="rate_recipe">Rate Recipe</string>
+
+    <!-- Profile screen -->
+    <string name="profile_name">ABIMBOLA</string>
+    <string name="profile_email">abims2642@gmail.com</string>
+    <string name="menu_my_profile">My Profile</string>
+    <string name="menu_messages">Messages</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_terms">Terms &amp; Privacy Policy</string>
+    <string name="menu_logout">Logout</string>
+    <string name="messages_badge">2</string>
+    <string name="edit">Edit</string>
+
+    <!-- Login green screen -->
+    <string name="login_title">Login</string>
+    <string name="login_subtitle_green">Welcome back please login to your account</string>
+    <string name="hint_username">User Name</string>
+    <string name="hint_password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="btn_login">Login</string>
+    <string name="signup_prompt">Don’t have an account? Signup</string>
+
+    <!-- Login pink screen -->
+    <string name="brand_name">KARYA TYPOGRAPHY</string>
+    <string name="login_subtitle_pink">Welcome back please login to your account!</string>
+    <string name="value_username_pink">muuji_16</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="signup_prompt_pink">Don’t have an account? Sign Up</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BTVN_01</string>
+    <string name="tab_a">TAB A</string>
+    <string name="tab_b">TAB B</string>
+    <string name="tab_c">TAB C</string>
+    <string name="tab_d">TAB D</string>
+</resources>
